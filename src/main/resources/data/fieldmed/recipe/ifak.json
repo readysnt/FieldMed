@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "S S",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "S": {
+      "item": "fieldmed:syringe"
+    }
+  },
+  "result": {
+    "id": "fieldmed:ifak",
+    "count": 2
+  }
+}

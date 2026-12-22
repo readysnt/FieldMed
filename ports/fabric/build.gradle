@@ -1,0 +1,16 @@
+plugins {
+    id 'fabric-loom' version '1.14.10'
+}
+version = '2.0'
+group = 'com.minecraft.fieldmed'
+repositories { mavenCentral() }
+dependencies {
+    minecraft "com.mojang:minecraft:1.21.1"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:0.18.4"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:0.116.19+1.21.1"
+}
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+apply from: '../shared.gradle'
+base.archivesName = 'FieldMed-Fabric-1.21.1'

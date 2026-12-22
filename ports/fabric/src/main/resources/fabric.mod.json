@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "fieldmed",
+  "version": "2.0",
+  "name": "FieldMed (Fabric)",
+  "authors": [
+    "ReadySNT"
+  ],
+  "license": "All Rights Reserved",
+  "entrypoints": {
+    "main": [
+      "com.minecraft.fieldmed.FieldMed"
+    ],
+    "client": [
+      "com.minecraft.fieldmed.FabricClient"
+    ]
+  },
+  "mixins": [
+    "fieldmed.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*"
+  }
+}

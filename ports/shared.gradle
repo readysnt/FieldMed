@@ -1,0 +1,10 @@
+sourceSets.main.java.srcDir '../shared/src/main/java'
+tasks.named('compileJava') {
+    source fileTree('../../src/main/java') { include '**/item/*.java' }
+}
+tasks.named('processResources') {
+    from('../../src/main/resources') {
+        include 'assets/**', 'data/**'
+        exclude 'data/fieldmed/recipe/panacea.json'
+    }
+}
