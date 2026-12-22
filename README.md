@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="docs/logo.png" width="200" alt="FieldMed Logo">
+</p>
+
+<h1 align="center">FieldMed</h1>
 # FieldMed 2.0
 
 **Minecraft Java Edition 1.21.1** · **NeoForge / Fabric** · **Java 21** · [GPL-3.0-only](LICENSE)
