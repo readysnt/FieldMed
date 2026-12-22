@@ -1,4 +1,5 @@
 # Gradle, NeoGradle, Loom и локальные артефакты всех модулей
+/release/
 .gradle/
 .gradle-local/
 .gradle-home/

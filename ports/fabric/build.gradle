@@ -14,3 +14,8 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 apply from: '../shared.gradle'
 base.archivesName = 'FieldMed-Fabric-1.21.1'
+
+tasks.named('jar', Jar) {
+    from('../../LICENSE')
+    from('../../licenses') { into 'licenses' }
+}
